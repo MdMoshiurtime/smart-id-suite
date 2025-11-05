@@ -1,0 +1,18 @@
+# Core OCR
+pytesseract>=0.3.10
+opencv-python>=4.9.0.80
+Pillow>=10.2.0
+numpy>=1.24.0
+easyocr>=1.7.2
+
+# Utilities
+rapidfuzz>=3.5.2
+python-dateutil>=2.9.0
+
+# Web/API
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+
+# UI
+streamlit>=1.32.0
